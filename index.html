@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nhận diện biển báo cấm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow" id="team">Nhóm</p>
+      <h1 id="aiName">Nhận diện biển báo cấm</h1>
+      <p class="tagline" id="tagline"></p>
+      <div class="sign-strip" id="signStrip"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ======================= DÙNG THỬ ======================= -->
+    <section id="demo" class="card">
+      <h2>Thử ngay</h2>
+      <div class="controls">
+        <button id="btnCam" class="btn primary">📷 Bật camera</button>
+        <button id="btnFlip" class="btn" hidden>🔄 Đổi camera</button>
+        <label class="btn">🖼️ Chọn ảnh<input id="fileInput" type="file" accept="image/*" hidden></label>
+      </div>
+      <p id="status" class="status">Đang tải model…</p>
+
+      <div class="demo-grid">
+        <div class="viewer">
+          <video id="video" playsinline muted hidden></video>
+          <img id="preview" alt="" hidden>
+          <div id="placeholder" class="placeholder">Bật camera hoặc chọn một ảnh biển báo</div>
+          <div class="frame"></div>
+        </div>
+        <div class="result">
+          <div id="topResult" class="top">
+            <div class="top-sign" id="topSign"></div>
+            <div>
+              <div class="top-name" id="topName">—</div>
+              <div class="top-note" id="topNote"></div>
+            </div>
+          </div>
+          <div id="bars" class="bars"></div>
+        </div>
+      </div>
+      <p class="hint">Mẹo: để biển báo nằm giữa khung vuông, chiếm khoảng nửa khung. Ảnh không bị gửi đi đâu, mọi thứ chạy ngay trên máy bạn.</p>
+    </section>
+
+    <!-- ======================= CÁCH DẠY ======================= -->
+    <section class="card">
+      <h2>Nhóm đã dạy AI thế nào?</h2>
+      <p>Mô hình được train trên <a href="https://teachablemachine.withgoogle.com/" target="_blank" rel="noopener">Teachable Machine</a> với 6 lớp. Lớp <b>“Khác”</b> giúp AI có chỗ xếp những thứ không phải 5 biển chính, vì Teachable Machine luôn phải chọn một lớp.</p>
+      <div class="class-grid" id="classGrid"></div>
+    </section>
+
+    <!-- ======================= KẾT QUẢ ======================= -->
+    <section class="card">
+      <h2>Tỉ lệ đúng qua 3 phiên bản</h2>
+      <div class="legend">
+        <span><i class="c1"></i>Bình thường</span>
+        <span><i class="c2"></i>Điều kiện khác</span>
+        <span><i class="c3"></i>Vật lạ</span>
+      </div>
+      <div id="versions" class="versions"></div>
+    </section>
+
+    <section class="card">
+      <h2>AI sai khi nào?</h2>
+      <div id="mistakes" class="mistakes"></div>
+    </section>
+
+    <section class="card">
+      <h2>Thành viên</h2>
+      <ul id="members" class="members"></ul>
+      <p class="ai-usage"><b>Nhóm đã dùng AI vào:</b> <span id="aiUsage"></span></p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">CSC00006 Giới thiệu ngành Trí tuệ nhân tạo · Đồ án 2 · ĐH Khoa học Tự nhiên, ĐHQG-HCM</footer>
+
+  <canvas id="work" width="224" height="224" hidden></canvas>
+
+  <!-- Thư viện của Teachable Machine (phiên bản cố định cho ổn định) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8.5/dist/teachablemachine-image.min.js"></script>
+  <script src="config.js"></script>
+  <script src="signs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
