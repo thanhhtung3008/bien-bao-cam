@@ -36,9 +36,9 @@ window.APP_CONFIG = {
 
   // Ô "AI sai khi nào?" – ghi ví dụ thật
   MISTAKES: [
-    { what: "Ví dụ: biển cấm rẽ trái chụp nghiêng nhiều", got: "Cấm quay đầu", why: "Mũi tên bị méo, giống mũi tên quay đầu." },
-    { what: "Ví dụ: logo Vietcombank tròn", got: "Cấm đỗ xe", why: "Hình tròn có viền, màu xanh." },
-    { what: "Ví dụ: biển cấm rẽ phải in trên điện thoại", got: "Cấm rẽ trái", why: "Camera trước bị lật gương." },
+    { what: "Biển cấm rẽ trái", got: "Cấm quay đầu (100%)", why: "Mũi tên rẽ trái cong xuống giống mũi tên quay đầu." },
+    { what: "Biển cấm ô tô (không thuộc 5 biển)", got: "Cấm quay đầu (100%)", why: "Cùng vòng đỏ, gạch chéo, hình đen ở giữa; nhóm thiếu ảnh biển tròn khác trong lớp Khác." },
+    { what: "Khung trắng, không có biển nào", got: "Cấm rẽ phải (100%)", why: "AI luôn phải chọn 1 trong 6 lớp; lớp Khác thiếu ảnh nền trống." },
   ],
 
   MEMBERS: [
