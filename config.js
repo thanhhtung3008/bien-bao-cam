@@ -42,11 +42,11 @@ window.APP_CONFIG = {
   ],
 
   MEMBERS: [
-    { name: "Thành viên 1", id: "MSSV", role: "Nhóm trưởng, thu dữ liệu" },
-    { name: "Thành viên 2", id: "MSSV", role: "Thu dữ liệu, bộ thử" },
-    { name: "Thành viên 3", id: "MSSV", role: "Thu dữ liệu, poster" },
-    { name: "Thành viên 4", id: "MSSV", role: "Bộ thử, Google Sheets" },
-    { name: "Thành viên 5", id: "MSSV", role: "Web, poster" },
+    { name: "Nguyễn Thế Khang",   id: "", role: "" },
+    { name: "Nguyễn Thanh Tùng",  id: "", role: "" },
+    { name: "Phùng Quang Minh",   id: "", role: "" },
+    { name: "Phan Huỳnh Bảo Trí", id: "", role: "" },
+    { name: "Đặng Ngọc Bảo",      id: "", role: "" },
   ],
 
   AI_USAGE: "Dùng Claude để viết code trang web; dùng Teachable Machine để train model.",
