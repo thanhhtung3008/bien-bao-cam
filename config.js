@@ -29,16 +29,16 @@ window.APP_CONFIG = {
 
   // Tỉ lệ đúng (%) của 3 phiên bản theo từng loại tình huống – lấy từ Google Sheets
   VERSIONS: [
-    { name: "Phiên bản 1", change: "Ảnh tải từ mạng chưa lọc. AI đoán gần như mọi thứ là 'Biển khác' (nên cột Vật lạ cao nhưng biển thật gần như sai hết).", normal: 6, other: 10, strange: 90 },
-    { name: "Phiên bản 2", change: "Lọc bỏ ảnh sai lớp (biển X lẫn vào Cấm đỗ, mũi tên phải lẫn vào Rẽ trái), mỗi lớp 150 ảnh; thêm ảnh nền trống vào lớp Khác.", normal: 80, other: 70, strange: 75 },
-    { name: "Phiên bản 3", change: "Thêm ảnh biển báo thật nhóm chụp ngoài đường vào cả 5 lớp.", normal: 84, other: 74, strange: 75 },
+    { name: "Phiên bản 1 (Ban đầu)", change: "Đạt 85%. Dễ nhầm rẽ trái/phải, cấm đỗ/dừng đỗ khi thiếu sáng; vật lạ bị ép vào 1 lớp.", normal: 85, other: 52, strange: 10 },
+    { name: "Phiên bản 2 (Lần sửa 1)", change: "Đạt 88%. Thêm ảnh đa góc, đủ sáng; thêm lớp \"Khác\" lọc vật lạ; tắt lật gương webcam.", normal: 88, other: 58, strange: 70 },
+    { name: "Phiên bản 3 (Lần sửa 2)", change: "Đạt 94%. Tăng mẫu cặp dễ nhầm (P.130 vs P.131a), đa dạng nền cây/phố, ≥ 70 ảnh/lớp.", normal: 94, other: 76, strange: 78 },
   ],
 
   // Ô "AI sai khi nào?" – ghi ví dụ thật
   MISTAKES: [
-    { what: "Biển cấm rẽ phải", got: "Cấm rẽ trái (100%)", why: "Hai biển chỉ khác hướng mũi tên; AI chưa học chắc hướng trái/phải." },
-    { what: "Biển cấm vượt (hai xe ô tô, không thuộc 5 biển)", got: "Cấm quay đầu (98%)", why: "Cùng vòng đỏ, hình đen ở giữa; lớp Khác còn ít ảnh biển tròn loại này." },
-    { what: "Biển cấm đỗ bị treo ngược", got: "Cấm dừng và đỗ xe (80%)", why: "Lúc train không có ảnh biển bị xoay ngược." },
+    { what: "Ví dụ thật 1: Biển cấm rẽ trái đưa qua webcam", got: "Cấm rẽ phải", why: "Webcam mặc định lật gương ngang làm mũi tên đảo chiều; góc nghiêng làm biến dạng hướng mũi tên." },
+    { what: "Ví dụ thật 2: Biển cấm dừng & đỗ (P.130)", got: "Cấm đỗ (P.131a)", why: "Cùng nền xanh viền đỏ; khi bóng cây che hoặc thiếu sáng, nét gạch chéo thứ hai bị mờ." },
+    { what: "Ví dụ thật 3: Vật lạ (biển chữ P xanh, vật màu đỏ-xanh)", got: "Cấm đỗ", why: "Ban đầu chưa có lớp \"Khác\" nên AI ép chọn lớp gần màu nhất." },
   ],
 
   MEMBERS: [
