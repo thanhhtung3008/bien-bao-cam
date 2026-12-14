@@ -12,7 +12,7 @@ window.APP_CONFIG = {
   // Dưới ngưỡng này thì trang báo "Chưa chắc" thay vì đoán bừa
   THRESHOLD: 0.6,
 
-  TEAM_NAME: "Nhóm 6",
+  TEAM_NAME: "Astral Knight",
   AI_NAME: "Mắt Thần Biển Cấm",
   TAGLINE: "Đưa một biển báo vào camera, AI cho biết đó là biển cấm gì. Dành cho người mới học luật giao thông.",
 
@@ -42,11 +42,11 @@ window.APP_CONFIG = {
   ],
 
   MEMBERS: [
-    { name: "Nguyễn Thế Khang",   id: "", role: "" },
-    { name: "Nguyễn Thanh Tùng",  id: "", role: "" },
-    { name: "Phùng Quang Minh",   id: "", role: "" },
-    { name: "Phan Huỳnh Bảo Trí", id: "", role: "" },
-    { name: "Đặng Ngọc Bảo",      id: "", role: "" },
+    { name: "Nguyễn Thế Khang",   id: "", role: "Thu ảnh lớp Cấm rẽ trái · Biển khác · Poster" },
+    { name: "Nguyễn Thanh Tùng",  id: "", role: "Thu ảnh lớp Cấm dừng và đỗ xe · Biển khác · Poster" },
+    { name: "Phùng Quang Minh",   id: "", role: "Thu ảnh lớp Cấm quay đầu · Biển khác · Poster" },
+    { name: "Phan Huỳnh Bảo Trí", id: "", role: "Thu ảnh lớp Cấm đỗ xe · Biển khác · Poster" },
+    { name: "Đặng Ngọc Bảo",      id: "", role: "Thu ảnh lớp Cấm rẽ phải · Biển khác · Poster" },
   ],
 
   AI_USAGE: "Dùng Claude để viết code trang web; dùng Teachable Machine để train model.",
