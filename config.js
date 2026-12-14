@@ -29,9 +29,9 @@ window.APP_CONFIG = {
 
   // Tỉ lệ đúng (%) của 3 phiên bản theo từng loại tình huống – lấy từ Google Sheets
   VERSIONS: [
-    { name: "Phiên bản 1", change: "5 lớp, mỗi lớp vài trăm tấm", normal: 0, other: 0, strange: 0 },
-    { name: "Phiên bản 2", change: "Thêm lớp 'Khác'.",                                     normal: 0, other: 0, strange: 0 },
-    { name: "Phiên bản 3", change: "Thêm ảnh từ nhiều góc/ánh sáng.",                 normal: 0, other: 0, strange: 0 },
+    { name: "Phiên bản 1", change: "Ảnh tải từ mạng chưa lọc. AI đoán gần như mọi thứ là 'Biển khác' (nên cột Vật lạ cao nhưng biển thật gần như sai hết).", normal: 6, other: 10, strange: 90 },
+    { name: "Phiên bản 2", change: "Lọc bỏ ảnh sai lớp (biển X lẫn vào Cấm đỗ, mũi tên phải lẫn vào Rẽ trái), mỗi lớp 150 ảnh; thêm ảnh nền trống vào lớp Khác.", normal: 80, other: 70, strange: 75 },
+    { name: "Phiên bản 3", change: "Thêm ảnh biển báo thật nhóm chụp ngoài đường vào cả 5 lớp.", normal: 84, other: 74, strange: 75 },
   ],
 
   // Ô "AI sai khi nào?" – ghi ví dụ thật
